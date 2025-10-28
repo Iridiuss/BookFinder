@@ -3,15 +3,18 @@ import { AuthContext } from "../context/AuthContext";
 import { useNavigate } from "react-router-dom";
 
 export default function Login() {
+  // Access auth API from context and current user state
   const { loginWithGoogle, user } = useContext(AuthContext);
   const navigate = useNavigate();
 
+  // If the user is already logged in, send them to genre selection
   React.useEffect(() => {
     if (user) {
       navigate("/genres");
     }
   }, [user, navigate]);
 
+  // Trigger Google OAuth sign-in via Firebase
   const handleGoogleLogin = async () => {
     try {
       await loginWithGoogle();
@@ -25,6 +28,7 @@ export default function Login() {
   return (
     <div
       style={{
+        // Center the login content and provide a subtle gradient backdrop
         height: "100vh",
         display: "flex",
         flexDirection: "column",
@@ -41,7 +45,8 @@ export default function Login() {
       <button
         onClick={handleGoogleLogin}
         style={{
-          background: "#4285F4",
+          // Prominent Google sign-in button
+          background: "#0b043b",
           color: "white",
           border: "none",
           borderRadius: "8px",

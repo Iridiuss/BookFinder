@@ -33,21 +33,6 @@ export default function Navbar() {
       </div>
 
       <div style={{ display: "flex", alignItems: "center", gap: "20px" }}>
-        {/* <button
-          onClick={() => navigate("/liked")}
-          style={{
-            background: "none",
-            border: "none",
-            fontSize: "1rem",
-            color: "#555",
-            cursor: "pointer",
-            transition: "color 0.2s ease",
-          }}
-          onMouseEnter={(e) => (e.currentTarget.style.color = "#007bff")}
-          onMouseLeave={(e) => (e.currentTarget.style.color = "#555")}
-        >
-          Liked Books
-        </button> */}
 
         {user && (
           <img

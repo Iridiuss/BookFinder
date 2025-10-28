@@ -1,70 +1,52 @@
-# Getting Started with Create React App
+📚 BookFinder — Personalized Book Discovery App
+🌟 Overview
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+BookFinder is a React web app that lets users discover, search, and explore books based on their favorite genres. It uses Firebase Authentication for secure Google login and integrates the OpenLibrary API to fetch real-time book details including titles, authors, and summaries.
 
-## Available Scripts
+🚀 Features
 
-In the project directory, you can run:
+✅ Google Sign-In with Firebase Auth — Seamless and secure login experience.
+✅ Genre Selection — Users can select preferred genres on first login.
+✅ Dynamic Book Feed — Personalized recommendations powered by OpenLibrary.
+✅ Book Details Modal — Displays author info, high-quality cover, and summary.
+✅ Search Functionality — Find any book by title instantly.
+✅ Responsive UI — Clean and adaptive interface built with React and inline CSS.
 
-### `npm start`
+🧩 Tech Stack
+Category	Technologies Used
+Frontend	React (Create React App), Axios
+Backend / Auth	Firebase Authentication
+API Integration	OpenLibrary API
+Styling	Inline CSS (for simplicity & reusability)
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+🛠️ Installation & Setup
+Clone this repository:
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+```bash
+git clone https://github.com/Iridiuss/BookFinder.git
+cd book-finder
+```
 
-### `npm test`
+Install dependencies:
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+```bash
+npm install
+```
 
-### `npm run build`
+Add Firebase config:
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- Create a new Firebase project.
+- Enable Google Authentication in Firebase Console.
+- Add your app’s domain (localhost + deployed domain) under Authentication → Settings → Authorized Domains.
+- Replace Firebase config inside src/context/AuthContext.jsx.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Run the development server:
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```bash
+npm start
+```
 
-### `npm run eject`
+🪶 Author
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+✨ Developed by Soumya V.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)

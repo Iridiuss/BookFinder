@@ -1,12 +1,18 @@
 import React from "react";
 
+// Static list of selectable genres shown as pills
 const genres = [
   "Fiction", "Romance", "Fantasy", "Mystery",
   "Science Fiction", "Biography", "Thriller",
   "History", "Self Help", "Poetry"
 ];
 
+// Presents a responsive grid of genre buttons and manages selection toggles
+// Props:
+// - selectedGenres: string[] of currently selected genre names
+// - setSelectedGenres: state setter to update selected genres in parent
 export default function GenreSelector({ selectedGenres, setSelectedGenres }) {
+  // Toggle a genre in/out of the selected list
   const toggleGenre = (genre) => {
     if (selectedGenres.includes(genre)) {
       setSelectedGenres(selectedGenres.filter((g) => g !== genre));
@@ -18,6 +24,7 @@ export default function GenreSelector({ selectedGenres, setSelectedGenres }) {
   return (
     <div
       style={{
+        // Responsive grid: auto-fit ensures wrapping; min 120px per pill
         display: "grid",
         gridTemplateColumns: "repeat(auto-fit, minmax(120px, 1fr))",
         gap: "12px",
@@ -31,6 +38,7 @@ export default function GenreSelector({ selectedGenres, setSelectedGenres }) {
             key={genre}
             onClick={() => toggleGenre(genre)}
             style={{
+              // Visual state follows selection
               padding: "10px 16px",
               borderRadius: "20px",
               border: isSelected ? "1px solid #007bff" : "1px solid #ccc",
@@ -42,6 +50,7 @@ export default function GenreSelector({ selectedGenres, setSelectedGenres }) {
               transition: "all 0.2s ease",
             }}
             onMouseEnter={(e) => {
+              // Subtle hover for unselected pills
               if (!isSelected) e.currentTarget.style.background = "#f0f8ff";
             }}
             onMouseLeave={(e) => {
