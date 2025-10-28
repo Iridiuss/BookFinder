@@ -36,7 +36,7 @@ export default function Login() {
     >
       <h1 style={{ fontSize: "2rem", marginBottom: "1rem" }}>📚 Welcome to BookFinder</h1>
       <p style={{ marginBottom: "2rem", color: "#555" }}>
-        Find your next favorite book with AI-powered recommendations.
+        Find your next favorite book.
       </p>
       <button
         onClick={handleGoogleLogin}
